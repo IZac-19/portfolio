@@ -8,12 +8,15 @@ student and aspiring web developer in Addis Ababa.">
 <meta name="keywords" content="Isaac Assefa, portfolio, software engineering, artificial intelligence, AI, cybersecurity">
 <meta name="author" content="Isaac Assefa">
  <title>Isaac Assefa's Portfolio</title> 
+
+<link rel="stylesheet" href="css/style.css">
+
  <link rel="icon" type="image/jpeg" href="images/favicon.jpg">
 </head> 
 <body> 
   <header>
   <canvas id="logo" width="120" height="120">Isaac Assefa logo</canvas>
-  <h1>Isaac Assefa</h1>
+  <h1 >Isaac Assefa</h1>
   <img src="images/profile.JPG" alt="Isaac Assefa profile picture" width="200" height="200">
  <p>Software engineering student who is learning to build realtime features on websites.</p>
 <button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
@@ -331,7 +334,7 @@ ctx.textAlign = "center";
 ctx.textBaseline = "middle";
 ctx.fillText("IA", 60, 62);
 
-// --- BAR CHART CODE ---
+// BAR CHART CODE 
   const chart = document.getElementById('skillChart');
   const chartCtx = chart.getContext('2d');
 
