@@ -19,8 +19,8 @@
   <canvas id="logo" width="120" height="120">Isaac Assefa logo</canvas>
   <h1 >Isaac Assefa</h1>
   <img src="images/profile.JPG" alt="Isaac Assefa profile picture" width="200" height="200">
- <p>Software engineering student who is learning to build realtime features on websites.</p>
-<button type="button" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+ <p class="tagline">Software engineering student who is learning to build realtime features on websites.</p>
+<button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
 <dialog id="hireDialog">
   <h2>Available for internships</h2>
   <p>I am available for internships and freelance web projects from June 2027.</p>
@@ -141,19 +141,19 @@
     </section>
     <section id="projects">
     <h2 >Projects</h2>
-    <article>
+    <article class="card">
     <h3>Simple Calculator</h3>
     <img src="images/project-calculator.png" alt="Simple Calculator interface">
     <p>A calculator that adds, subtracts, multiplies and divides.</p>
     </article>
 
-    <article>
+    <article class="card">
     <h3>Library Management System</h3>
     <img src="images/project-library.png" alt="Library Management System interface">
     <p>A console program for borrowing and returning books.</p>
     </article>
 
-    <article>
+    <article class="card">
     <h3>rock, paper,Scissors game</h3>
     <img src="images/rock-paper-scissor.png" alt="game interface">
     <p>tried to build simple game that we used to play.</p>
@@ -166,6 +166,7 @@
     <h2>Education</h2>
     <h3>BSc in Software Engineering</h3>
 <p><abbr title="Addis Ababa Science and Technology University">AASTU</abbr>, <time datetime="2024-09">September 2024</time> - present</p>
+      <table>
       <caption>Academic Record - BSc in Software Engineering</caption>
       <thead>
         <tr>
@@ -305,8 +306,8 @@
         </fieldset>
 
         
-       <button type="submit">Send Message</button>
-        <button type="reset">Clear</button>
+        <button type="submit" class="btn">Send Message</button>
+        <button type="reset" class="btn btn-secondary">Clear</button>
     </form>
 </section>
 </main>
