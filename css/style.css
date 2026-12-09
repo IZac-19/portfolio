@@ -278,7 +278,7 @@ header nav a:hover {
 
 header .btn {
     background-color: hsl(37, 91%, 55%);
-    background-image: none; /* Lab 20 (Your Turn): Clears .btn gradient so orange shows */
+    background-image: none;
     color: #22313f;
 }
 
@@ -329,4 +329,27 @@ tbody tr:nth-child(even) {
 
 ul ul {
     list-style-type: square;
+}
+
+
+.screenshot {
+    float: left;
+    width: 45%;
+    margin: 0 1.5rem 1rem 0;
+}
+
+.card h3,
+.card details {
+    clear: both;
+}
+
+.card {
+    overflow: auto;
+}
+
+pre {
+    background-color: #22313f;
+    color: #e4e9f0;
+    padding: 1rem;
+    overflow: auto;
 }
