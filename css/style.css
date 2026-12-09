@@ -1,3 +1,18 @@
+:root {
+    --primary: #1f5fa8;
+    --primary-dark: #0b2d55;
+    --accent: hsl(37, 91%, 55%);
+    --text: #22313f;
+    --muted: #5a6b7d;
+    --bg: #f4f6f9;
+    --surface: white;
+    --surface-hover: #f8fafd;
+    --stripe: #eef2f7;
+    --border: #d5dde8;
+    --overlay: rgba(255, 255, 255, 0.88);
+    --space: 1rem;
+}
+
 
 * {
     box-sizing: border-box;
@@ -8,8 +23,8 @@ html {
 }
 
 body {
-    background-color: #f4f6f9;
-    color: #22313f;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -20,14 +35,14 @@ body {
 main {
     max-width: 900px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 var(--space);
 }
 
 header {
     text-align: center;
     padding: 2rem 1rem;
     background-image: url("../images/pattern.png"),
-                      linear-gradient(135deg, #1f5fa8, #0b2d55);
+                      linear-gradient(135deg, var(--primary), var(--primary-dark));
     color: white;
 }
 
@@ -59,7 +74,7 @@ h1, h2, h3 {
 }
 
 h1 {
-    color: #1f5fa8;
+    color: var(--primary);
     font-size: 2.5rem;
     text-align: center;
     font-weight: 700;
@@ -67,24 +82,24 @@ h1 {
 }
 
 h2 {
-    color: rgb(31, 95, 168);
+    color: var(--primary);
     font-size: 1.8rem;
     text-transform: uppercase;
     letter-spacing: 2px;
 }
 
 h3 {
-    color: hsl(212, 69%, 39%);
+    color: var(--primary);
     font-size: 1.2rem;
 }
 
 a {
-    color: #1f5fa8;
+    color: var(--primary);
     text-decoration: none;
 }
 
 a:link {
-    color: #1f5fa8;
+    color: var(--primary);
 }
 
 a:visited {
@@ -140,7 +155,7 @@ main a[href$=".html"]::after {
 
 h2::before {
     content: "// ";
-    color: hsl(37, 91%, 55%);
+    color: var(--accent);
 }
 
 h2 + p::first-line {
@@ -150,13 +165,13 @@ h2 + p::first-line {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #5a6b7d;
+    color: var(--muted);
     letter-spacing: 1px;
 }
 
 .btn {
-    background-color: #1f5fa8;
-    background-image: linear-gradient(135deg, #1f5fa8, #16467d);
+    background-color: var(--primary);
+    background-image: linear-gradient(135deg, var(--primary), #16467d);
     color: white;
     font-family: inherit;
     font-size: 1rem;
@@ -190,19 +205,19 @@ aside {
 }
 
 aside {
-    border-left: 6px solid hsl(37, 91%, 55%);
+    border-left: 6px solid var(--accent);
 }
 
 .card {
-    background-color: white;
+    background-color: var(--surface);
     padding: 1rem 1.5rem;                      
     margin: 1rem 0;                            
-    border: 1px solid #d5dde8;                  
-    border-left: 4px solid hsl(37, 91%, 55%);    
+    border: 1px solid var(--border);                  
+    border-left: 4px solid var(--accent);    
 }
 
 .card:hover {
-    background-color: #f8fafd;
+    background-color: var(--surface-hover);
 }
 
 .card img,
@@ -226,7 +241,7 @@ iframe {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #d5dde8;
+    border: 2px solid var(--border);
 }
 
 input[type="text"],
@@ -235,14 +250,16 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
     padding: 0.4rem; 
+    background-color: var(--surface);
+    color: var(--text);
 }
 
 #contact {
-    background-image: linear-gradient(rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.88)),
+    background-image: linear-gradient(var(--overlay), var(--overlay)),
                       url("../images/contact-bg.jpg");
     background-size: cover;
     background-position: center;
@@ -253,7 +270,7 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #1f5fa8;
+    border: 2px solid var(--primary);
     font-weight: 600;
     text-transform: uppercase;
     font-size: 0.9rem;
@@ -277,7 +294,7 @@ nav a:hover {
 }
 
 header .btn {
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     background-image: none; 
     color: #22313f;
 }
@@ -291,7 +308,7 @@ label[for^="lvl"] {
 }
 
 .card > p {
-    color: #5a6b7d;
+    color: var(--muted);
 }
 
 h2 + p {
@@ -309,12 +326,12 @@ ol li:first-child {
 table {
     border-collapse: collapse;
     margin: 1rem 0;
-    background-color: white;
+    background-color: var(--surface);
 }
 
 th,
 td {
-    border: 1px solid #c5d0de;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -324,12 +341,13 @@ caption {
 }
 
 tbody tr:nth-child(even) {
-    background-color: #eef2f7;
+    background-color: var(--stripe);
 }
 
 ul ul {
     list-style-type: square;
 }
+
 
 .screenshot {
     float: left;
@@ -355,13 +373,12 @@ pre {
 
 html {
     scroll-padding-top: 4rem; 
-}
 
 body > nav {
     position: sticky;
     top: 0;
     z-index: 100;
-    background-color: #0b2d55;
+    background-color: var(--primary-dark);
     text-align: center;
     padding: 0.5rem;
 }
@@ -371,7 +388,7 @@ a.back-to-top {
     bottom: 1.5rem;
     right: 1.5rem;
     z-index: 100;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
@@ -385,7 +402,7 @@ a.back-to-top {
     position: absolute;
     top: 0.75rem;
     right: 0.75rem;
-    background-color: hsl(37, 91%, 55%);
+    background-color: var(--accent);
     color: #22313f;
     font-size: 0.75rem;
     padding: 0.2rem 0.6rem;
@@ -405,11 +422,10 @@ a.back-to-top {
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
     text-align: center;
 }
-
 
 header {
     display: flex;
@@ -465,8 +481,8 @@ footer p {
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
 header:not(:has(.hero-text)) {
