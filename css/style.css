@@ -1,4 +1,3 @@
-
 * {
     box-sizing: border-box;
 }
@@ -278,7 +277,7 @@ nav a:hover {
 
 header .btn {
     background-color: hsl(37, 91%, 55%);
-    background-image: none; 
+    background-image: none; /* Lab 20 (Your Turn): Clears .btn gradient so orange shows */
     color: #22313f;
 }
 
@@ -331,7 +330,11 @@ ul ul {
     list-style-type: square;
 }
 
+/* ==========================================
+   Chapter 3 Part II
+   ========================================== */
 
+/* ---------- Lab 21: Float and overflow ---------- */
 .screenshot {
     float: left;
     width: 45%;
@@ -354,8 +357,9 @@ pre {
     overflow: auto;
 }
 
+/* ---------- Lab 22: Position, z-index, centring ---------- */
 html {
-    scroll-padding-top: 4rem; 
+    scroll-padding-top: 4rem; /* menu links no longer hide headings under the sticky menu */
 }
 
 body > nav {
@@ -409,4 +413,68 @@ a.back-to-top {
     background-color: white;
     border: 1px solid #d5dde8;
     text-align: center;
+}
+
+/* ---------- Lab 23: Flexbox ---------- */
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+#logo,
+header img {
+    margin: 0;
+}
+
+.hero-text,
+.hero-text h1,
+.hero-text .tagline {
+    text-align: left;
+}
+
+.hero-text {
+    max-width: 28rem; /* keeps the text beside the photo instead of wrapping below it */
+}
+
+.hero-text h1 {
+    margin: 0 0 0.5rem;
+}
+
+body > nav {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    margin: 0.25rem 0;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.contact-links p {
+    margin: 0;
+    padding: 0.4rem 0.8rem;
+    background-color: white;
+    border: 1px solid #d5dde8;
+}
+
+/* projects.html and thank-you.html headers only hold a title + menu: keep them stacked */
+header:not(:has(.hero-text)) {
+    flex-direction: column;
 }

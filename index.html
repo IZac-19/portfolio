@@ -17,17 +17,19 @@
 <body> 
   <header id="top">
   <canvas id="logo" width="120" height="120">Isaac Assefa logo</canvas>
-  <h1 >Isaac Assefa</h1>
   <img src="images/profile.JPG" alt="Isaac Assefa profile picture" width="200" height="200">
- <p class="tagline">Software engineering student who is learning to build realtime features on websites.</p>
-<button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
-<dialog id="hireDialog">
-  <h2>Available for internships</h2>
-  <p>I am available for internships and freelance web projects from June 2027.</p>
-  <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
-  <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
-</dialog>
-  </header>
+  <div class="hero-text">
+    <h1>Isaac Assefa</h1>
+    <p class="tagline">Software engineering student who is learning to build realtime features on websites.</p>
+    <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">Hire me</button>
+    <dialog id="hireDialog">
+      <h2>Available for internships</h2>
+      <p>I am available for internships and freelance web projects from June 2027.</p>
+      <p><a href="#contact">Send me a message</a> or <a href="files/cv.pdf" download>download my <abbr title="Curriculum Vitae">CV</abbr></a>.</p>
+      <button type="button" onclick="document.getElementById('hireDialog').close()">Close</button>
+    </dialog>
+  </div>
+</header>
 <nav>
           <a href="#about">About</a> 
           <a href="#skills">Skills</a>  
@@ -232,10 +234,13 @@
     <section id="contact">
     <h2>Contact</h2>
     <p>Address:<br>Addis Ababa,<br>Ethiopia</p>
-    <p>Email: <a href="mailto:izacassefa@gmail.com">izacassefa@gmail.com</a></p>
-<p>Call me: <a href="tel:+251991230672">+251&nbsp;991&nbsp;230&nbsp;672</a></p>    <p>GitHub: <a href="https://github.com/IZac-19">github.com/IZac-19</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/isaacassefa">linkedin.com/in/isaacassefa</a></p>
-    <p><a href="files/cv.pdf" download>Download my CV (PDF)</a></p>
+    <div class="contact-links">
+      <p>Email: <a href="mailto:izacassefa@gmail.com">izacassefa@gmail.com</a></p>
+      <p>Call me: <a href="tel:+251991230672">+251&nbsp;991&nbsp;230&nbsp;672</a></p>
+      <p>GitHub: <a href="https://github.com/IZac-19">github.com/IZac-19</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/isaacassefa">linkedin.com/in/isaacassefa</a></p>
+      <p><a href="files/cv.pdf" download>Download my CV (PDF)</a></p>
+    </div>
 
 <h3>Where I study</h3>
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7131.329305705772!2d38.805600869849826!3d8.889278914979645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b82a7e392203f%3A0xb05f440eacc98f9f!2sAddis%20Ababa%20Science%20and%20Technology%20University!5e0!3m2!1sen!2set!4v1793734549469!5m2!1sen!2set"
