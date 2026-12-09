@@ -1,3 +1,4 @@
+
 * {
     box-sizing: border-box;
 }
@@ -277,7 +278,7 @@ nav a:hover {
 
 header .btn {
     background-color: hsl(37, 91%, 55%);
-    background-image: none; /* Lab 20 (Your Turn): Clears .btn gradient so orange shows */
+    background-image: none; 
     color: #22313f;
 }
 
@@ -330,11 +331,6 @@ ul ul {
     list-style-type: square;
 }
 
-/* ==========================================
-   Chapter 3 Part II
-   ========================================== */
-
-/* ---------- Lab 21: Float and overflow ---------- */
 .screenshot {
     float: left;
     width: 45%;
@@ -357,9 +353,8 @@ pre {
     overflow: auto;
 }
 
-/* ---------- Lab 22: Position, z-index, centring ---------- */
 html {
-    scroll-padding-top: 4rem; /* menu links no longer hide headings under the sticky menu */
+    scroll-padding-top: 4rem; 
 }
 
 body > nav {
@@ -415,7 +410,7 @@ a.back-to-top {
     text-align: center;
 }
 
-/* ---------- Lab 23: Flexbox ---------- */
+
 header {
     display: flex;
     flex-direction: row;
@@ -437,7 +432,7 @@ header img {
 }
 
 .hero-text {
-    max-width: 28rem; /* keeps the text beside the photo instead of wrapping below it */
+    max-width: 28rem; 
 }
 
 .hero-text h1 {
@@ -474,7 +469,23 @@ footer p {
     border: 1px solid #d5dde8;
 }
 
-/* projects.html and thank-you.html headers only hold a title + menu: keep them stacked */
 header:not(:has(.hero-text)) {
     flex-direction: column;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-grid .card {
+    margin: 0;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 2rem;
+    row-gap: 1rem;
 }
